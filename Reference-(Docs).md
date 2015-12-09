@@ -17,4 +17,3 @@
 | animateTransition     | boolean | TRUE    | whether or not to animate the transition when the arrows are clicked                                                        |
 | animationSpeed       | int     | 500     | Number of milliseconds it takes to transition                                                                               |
 | rtl                    | boolean | FALSE   | Change the slider direction to right-to-left (for foreign country usage)                                                    |
-| additionalItemClass  | string  |         | Add an additional class to each product <div> to give more control to the designer                                          |
