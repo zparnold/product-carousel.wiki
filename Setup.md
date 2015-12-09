@@ -10,13 +10,15 @@ Add any `<div>` to your HTML page and add the class `"product-carousel"` to it l
 * `<div class="product-carousel">`
 
 Finally in the footer of your HTML document before the `</body>` tag, insert the following line:
-    <script>
-        $(".product-carousel").productCarousel()
-    </script>
-
-Or
-    <script>
-        $(".product-carousel").productCarousel(opts)
-    </script>
-
+```
+<script>
+    $(".product-carousel").productCarousel()
+</script>
+```
+Or:
+```
+<script>
+    $(".product-carousel").productCarousel(opts)
+</script>
+```
 Where `opts` is a JSON object containing options specified in the documentation on the next page.
