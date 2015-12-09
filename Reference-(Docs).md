@@ -15,6 +15,6 @@
 | arrowClass            | string  |         | a css attribute to give the arrow <div> to allow for control over the arrow look and feel                                   |
 | displayScrollbar      | boolean | FALSE    | whether or not to display the scrollbar at the bottom of the carousel                                                       |
 | animateTransition     | boolean | TRUE    | whether or not to animate the transition when the arrows are clicked                                                        |
-| transitionSpeed       | int     | 500     | Number of milliseconds it takes to transition                                                                               |
+| animationSpeed       | int     | 500     | Number of milliseconds it takes to transition                                                                               |
 | rtl                    | boolean | FALSE   | Change the slider direction to right-to-left (for foreign country usage)                                                    |
 | additionalItemClass  | string  |         | Add an additional class to each product <div> to give more control to the designer                                          |
