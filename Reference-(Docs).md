@@ -17,3 +17,4 @@
 | animateTransition     | boolean | TRUE    | whether or not to animate the transition when the arrows are clicked                                                        |
 | animationSpeed       | int     | 500     | Number of milliseconds it takes to transition                                                                               |
 | rtl                    | boolean | FALSE   | Change the slider direction to right-to-left (for foreign country usage)                                                    |
+|scrollBlockOrItem|string|'item'|Decides whether to scroll a block or 
