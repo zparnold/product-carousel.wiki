@@ -9,7 +9,7 @@
 | maxMobileItemWidth  | int     | 100     | (in pixels) the maximum width of each product being displayed                                                               |
 | displayArrows         | boolean | TRUE    | whether or not to display arrows at the end                                                                                 |
 | arrowClass            | string  |         | a css attribute to give the arrow <div> to allow for control over the arrow look and feel                                   |
-| displayScrollbar      | boolean | FALSE    | whether or not to display the scrollbar at the bottom of the carousel                                                       |
+| displayScrollbar      | boolean | TRUE    | whether or not to display the scrollbar at the bottom of the carousel                                                       |
 | animateTransition     | boolean | TRUE    | whether or not to animate the transition when the arrows are clicked                                                        |
 | animationSpeed       | int     | 500     | Number of milliseconds it takes to transition                                                                               |
 | rtl                    | boolean | FALSE   | Change the slider direction to right-to-left (for foreign country usage)                                                    |
