@@ -15,4 +15,4 @@
 | rtl                    | boolean | FALSE   | Change the slider direction to right-to-left (for foreign country usage)                                                    |
 |scrollBlockOrItem|string|'item'|Decides whether to scroll a `<div>` block's worth of items or just a single item|
 |displayDots|boolean|false|Display's page dots at the bottom of the slider|
-|dotsClass|string|'item'|Adds a CSS class to the display dots at the bottom of the slider|
+|dotsClass|string||Adds a CSS class to the display dots at the bottom of the slider|
