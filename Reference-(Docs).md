@@ -13,6 +13,6 @@
 | animateTransition     | boolean | TRUE    | whether or not to animate the transition when the arrows are clicked                                                        |
 | animationSpeed       | int     | 500     | Number of milliseconds it takes to transition                                                                               |
 | rtl                    | boolean | FALSE   | Change the slider direction to right-to-left (for foreign country usage)                                                    |
-|scrollBlockOrItem|string|'item'|Decides whether to scroll a `<div>` block's worth of items or just a single item|
+|scrollBlockOrItem|string|'block'|Decides whether to scroll a `<div>` block's worth of items or just a single item|
 |displayDots|boolean|TRUE|Display's page dots at the bottom of the slider|
 |dotsClass|string||Adds a CSS class to the display dots at the bottom of the slider|
