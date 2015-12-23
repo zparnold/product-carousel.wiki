@@ -2,9 +2,9 @@
 
 * Download the repository src or dist directory.
 * Add the following lines to the `<head>` of your HTML document
-* * `<link rel="stylesheet" href="product-carousel.css">`
-* * `<link rel="stylesheet" href="product-carousel-theme.css">`
-* * `<script type="text/javascript" src="product-carousel.js"></script>`
+* * `<link rel="stylesheet" href="horizontal.css">`
+* * `<script type="text/javascript" src="pc.js"></script>`
+* * `<script type="text/javascript" src="pcwrapper.js"></script>`
 
 Add any `<div>` to your HTML page and add the class `"product-carousel"` to it like so:
 * `<div class="product-carousel">`
@@ -12,13 +12,13 @@ Add any `<div>` to your HTML page and add the class `"product-carousel"` to it l
 Finally in the footer of your HTML document before the `</body>` tag, insert the following line:
 ```
 <script>
-    $(".product-carousel").productCarousel()
+    $(".product-carousel").PCWrapper()
 </script>
 ```
 Or:
 ```
 <script>
-    $(".product-carousel").productCarousel(opts)
+    $(".product-carousel").PCWrapper(opts)
 </script>
 ```
 Where `opts` is a JSON object containing options specified in the documentation on the next page.
