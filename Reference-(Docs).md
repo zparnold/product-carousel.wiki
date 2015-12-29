@@ -16,3 +16,4 @@
 |scrollBlockOrItem|string|'block'|Decides whether to scroll a `<div>` block's worth of items or just a single item|
 |displayDots|boolean|TRUE|Display's page dots at the bottom of the slider|
 |dotsClass|string||Adds a CSS class to the display dots at the bottom of the slider|
+|mobileArrowSize|integer|20|Sets the max-width of the mobile arrow view|
